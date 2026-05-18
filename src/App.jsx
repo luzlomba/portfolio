@@ -6,6 +6,8 @@ import Projects from './components/Projects'
 import Skills from './components/Skills'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import Experience from './components/Experience'
+import Education from './components/Education'
 
 function App() {
   return (
@@ -17,6 +19,8 @@ function App() {
       <div className="content-inner">
         <Hero />
         <About />
+        <Experience />
+        <Education />
         <Projects />
         <Skills />
         <Contact />

@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <footer>
-      <p>© 2026 Merlina Lombardi</p>
+      <p>© 2026 Luz Lombardi</p>
     </footer>
   )
 }

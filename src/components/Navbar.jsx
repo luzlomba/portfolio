@@ -5,7 +5,7 @@ function Navbar() {
 
 
   useEffect(() => { //cuando se carga la pantalla...
-    const sections = ['hero', 'about', 'projects', 'skills', 'contact']
+    const sections = ['hero', 'about', 'experience', 'education', 'projects', 'skills', 'contact']
 
     const handleScroll = () => {
       sections.forEach(id => {
@@ -28,12 +28,14 @@ function Navbar() {
   return (
     <div className="sidebar-content">
       <div className="profile-pic"></div>
-      <h2 className="sidebar-name">Merlina Lombardi</h2>
+      <h2 className="sidebar-name">Luz Lombardi</h2>
       <p className="sidebar-title">Estudiante de programación</p>
       <nav>
         <ul className="nav-links">
           <li><a href="#hero" className={active === 'hero' ? 'active' : ''}>Inicio</a></li>
           <li><a href="#about" className={active === 'about' ? 'active' : ''}>Sobre mí</a></li>
+          <li><a href="#experience" className={active === 'experience' ? 'active' : ''}>Experiencia</a></li>
+          <li><a href="#education" className={active === 'education' ? 'active' : ''}>Educación</a></li>
           <li><a href="#projects" className={active === 'projects' ? 'active' : ''}>Proyectos</a></li>
           <li><a href="#skills" className={active === 'skills' ? 'active' : ''}>Habilidades</a></li>
           <li><a href="#contact" className={active === 'contact' ? 'active' : ''}>Contacto</a></li>
